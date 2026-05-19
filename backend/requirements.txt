@@ -1,0 +1,25 @@
+fastapi==0.109.2
+uvicorn[standard]==0.27.1
+pydantic==2.6.1
+pydantic-settings==2.2.1
+python-multipart==0.0.9
+numpy==1.26.4
+opencv-python==4.9.0.80
+ultralytics==8.2.103
+
+# ================================================
+# IMPORTANT: Install PyTorch with CUDA
+# Run this command AFTER pip install:
+#
+# For NVIDIA GPU (CUDA 11.8):
+#   pip uninstall torch torchvision torchaudio -y
+#   pip install torch torchvision torchaudio --index-url https://download.pytorch.org/whl/cu118
+#
+# For NVIDIA GPU (CUDA 12.1):
+#   pip uninstall torch torchvision torchaudio -y
+#   pip install torch torchvision torchaudio --index-url https://download.pytorch.org/whl/cu121
+#
+# For CPU only (no GPU):
+#   pip install torch torchvision torchaudio
+# ================================================
+# torch==2.3.1  # Commented - install manually with CUDA for GPU support
